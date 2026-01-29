@@ -90,7 +90,7 @@ public class HN_KS24_CNTT3_NguyenDuyManh {
                     String target= sc.nextLine();
                     for (int i=0;i<current;i++){
                         if (array[i].toLowerCase().contains(target.toLowerCase())){
-                            System.out.printf("Chuỗi tìm thấy: ", array[i]);
+                            System.out.printf("Chuỗi tìm thấy: %s \n ", array[i]);
                         }
                     }
                     break;
